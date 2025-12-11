@@ -1,0 +1,2 @@
+# About This Project
+This project helps me learn Git and version control.
